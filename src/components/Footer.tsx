@@ -32,7 +32,7 @@ export function Footer() {
                 </div>
                 <div className="site-footer-row site-footer-meta">
                     <p>
-                        U.S. estimates. Prices checked September 9, 2026. Not
+                        U.S. estimates. Prices checked December 13, 2026. Not
                         affiliated with Apple.
                     </p>
                     <p>
