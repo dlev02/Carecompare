@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import type { Device } from '../data/devices';
 
-// U.S. terms checked September 9, 2026: https://www.apple.com/applecare/
+// U.S. terms checked December 13, 2026: https://www.apple.com/applecare/
 export const APPLECARE_ONE = { base: 19.99, additional: 5.99, baseSlots: 3 };
 export const APPLECARE_FAMILY = {
     monthly: 49.99,

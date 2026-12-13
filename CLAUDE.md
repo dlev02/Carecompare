@@ -40,6 +40,7 @@ Use Bun and the committed `bun.lock`. Read `package.json` for current versions a
 - `src/index.css` — Swiss editorial design tokens and responsive layouts.
 - `tests/calculator.test.ts` — focused pricing regression tests.
 - `docs/pricing-sources.md` — authoritative source links, verification date and unresolved historical-price limitations.
+- `docs/applecare-snapshot.json` & `scripts/check-applecare.mjs` — live AppleCare+ table & pricing drift checker (`bun run check-prices`, `--write-snapshot` to refresh the baseline after updating the catalog).
 
 ## How the Calculation Works
 

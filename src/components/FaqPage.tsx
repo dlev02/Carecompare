@@ -178,7 +178,7 @@ const GROUPS: Group[] = [
                 a: (
                     <p>
                         Apple’s official U.S. AppleCare pages, checked
-                        September 9, 2026. Every source and its date is listed
+                        December 13, 2026. Every source and its date is listed
                         in the{' '}
                         <a
                             href="https://github.com/dlev02/carecompare/blob/main/docs/pricing-sources.md"
